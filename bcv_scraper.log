@@ -2938,3 +2938,10 @@
 2026-12-18 01:18:17,460 - INFO - Email no configurado o deshabilitado
 2026-12-18 01:18:17,460 - INFO - Telegram no configurado o deshabilitado
 2026-12-18 01:18:17,460 - INFO - Proceso completado exitosamente
+2026-12-19 01:04:16,121 - INFO - Iniciando extracción del precio del dólar del BCV
+2026-12-19 01:04:16,121 - INFO - Accediendo a https://www.bcv.org.ve/
+2026-12-19 01:04:17,437 - INFO - Precio encontrado: 947,40280000
+2026-12-19 01:04:17,449 - INFO - Precio guardado: 947.4028 Bs
+2026-12-19 01:04:17,449 - INFO - Email no configurado o deshabilitado
+2026-12-19 01:04:17,449 - INFO - Telegram no configurado o deshabilitado
+2026-12-19 01:04:17,449 - INFO - Proceso completado exitosamente
