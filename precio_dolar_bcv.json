@@ -3850,5 +3850,14 @@
         "timestamp_precio": "2026-12-24T00:00:00-04:00",
         "zona_horaria": "America/Caracas (UTC-4)",
         "nota": "Precio corresponde al día indicado en fecha_precio"
+    },
+    {
+        "fecha_extraccion": "2026-12-24 22:16:50",
+        "fecha_precio": "2026-12-25 00:00:00",
+        "precio_dolar": 949.2226,
+        "timestamp_extraccion": "2026-12-24T22:16:50.817818-04:00",
+        "timestamp_precio": "2026-12-25T00:00:00-04:00",
+        "zona_horaria": "America/Caracas (UTC-4)",
+        "nota": "Precio corresponde al día indicado en fecha_precio"
     }
 ]
